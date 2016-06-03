@@ -1,4 +1,4 @@
-###The Following Things Could Help Us
+###The Following Things Could Be Helpful
 
 * [Android documentation](https://developer.android.com/training/index.html)
 * [Microsoft Band documentation](https://developer.microsoftband.com/Content/docs/Microsoft%20Band%20SDK.pdf)
