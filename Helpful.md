@@ -1,0 +1,6 @@
+###The Following Things Could Help Us
+
+* [Android documentation](https://developer.android.com/training/index.html)
+* [Microsoft Band documentation](https://developer.microsoftband.com/Content/docs/Microsoft%20Band%20SDK.pdf)
+* [determination of the heart rate using the camera and flashlight](https://github.com/phishman3579/android-heart-rate-monitor)
+* [Charts for Android](https://github.com/PhilJay/MPAndroidChart)
