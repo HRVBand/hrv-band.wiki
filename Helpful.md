@@ -6,5 +6,5 @@
 * [Charts for Android](https://github.com/PhilJay/MPAndroidChart)
 * Fourier-Transformation in Java: [JTransforms](https://github.com/wendykierp/JTransforms)
 * Interpolation
-** [link1](https://jetcracker.wordpress.com/2014/12/26/constrained-cubic-spline-java/)
-** [link2](https://github.com/mattstraehl/AmgiNori/blob/bc502a99ae6aa2840aaf2bf4bd997f22e519f883/app/src/main/java/com/matthias/android/amginori/utils/Interpolation.java)
+..* [link1](https://jetcracker.wordpress.com/2014/12/26/constrained-cubic-spline-java/)
+..* [link2](https://github.com/mattstraehl/AmgiNori/blob/bc502a99ae6aa2840aaf2bf4bd997f22e519f883/app/src/main/java/com/matthias/android/amginori/utils/Interpolation.java)
