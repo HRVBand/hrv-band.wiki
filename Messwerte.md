@@ -34,6 +34,18 @@ Nachteil geometrischer Methoden ist, dass Messungen von min. 20 Minuten nötig s
 ## Triangular Index
 Berechnung siehe [3] und [4]
 
+# Spektrale Methoden
+## Für Kurzzeitmessungen
+Es wird zwischen 3 Spektren unterschieden: very low Frequency (VLF), low frequency (LF), high frequency (HF).
+Die Einheit der Messung der 3 Spektren ist meist ms².
+### VLF
+Ist wahrscheinlich nicht relevant [3]
+
+## Für Langzeitmessungen (24h)
+Ultra low frequency (ULF) Komponente kommt hinzu.
+
+### 
+
 # Hinweise
 * HRV wird größer, mit längerer Messdauer
 * Standard Short-term Messdauer für SDNN liegt bei 5 mins
