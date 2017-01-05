@@ -6,6 +6,10 @@
 # RMSSD (Root Mean Square of Successive Differences)
 RMSSD ist ein Parameter der Kurzzeitvariabilität und wird zur Betrachtung des parasympathischen (Entspannung) Einflusses genutzt.
 
+# SDNN (Standardabweichung der NN)
+Indikator für die Gesamtvariabilität (hohe SDNN -> hohe HRV,
+niedrige SDNN -> niedrige HRV).
+
 ## Quellen
 [Wiki](https://en.wikipedia.org/wiki/Heart_rate_variability)
 [Quelle 1](http://www.bsafb.de/fileadmin/downloads/baet2013/Vortrag_Boeckelmann_23022013_Osnabrueck_fuer_die_web.pdf)
