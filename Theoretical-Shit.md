@@ -3,3 +3,10 @@
 
 # Parametric vs non-Parametric spectral Analysis
 Read: [Paper] (https://www.researchgate.net/publication/232532014_Comparing_Parametric_and_Nonparametric_Methods_for_Detecting_Phase_Synchronization_in_EEG)
+
+
+
+
+
+Sources
+[1] [Paper](http://www.escardio.org/static_file/Escardio/Guidelines/Scientific-Statements/guidelines-Heart-Rate-Variability-FT-1996.pdf)
