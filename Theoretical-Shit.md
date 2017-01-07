@@ -43,7 +43,7 @@ Despite medication, exercise training might decrease mortality and sudden cardia
 # Parametric vs non-Parametric spectral Analysis
 Read: [Paper] (https://www.researchgate.net/publication/232532014_Comparing_Parametric_and_Nonparametric_Methods_for_Detecting_Phase_Synchronization_in_EEG)
 
-# Normal values of standard measures of heart rate variability
+# Normal values of standard measures of heart rate variability [1]
 Variable | 24h
 --- | ---
 SDNN | 141 +- 39 ms
