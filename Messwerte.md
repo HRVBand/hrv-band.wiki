@@ -49,8 +49,10 @@ Ultra low frequency (ULF) Komponente kommt hinzu.
 # Hinweise
 * HRV wird größer, mit längerer Messdauer
 * Standard Short-term Messdauer für SDNN liegt bei 5 mins
+
 # Quellen
 1 [Wiki](https://en.wikipedia.org/wiki/Heart_rate_variability)
 2 [Quelle 1](http://www.bsafb.de/fileadmin/downloads/baet2013/Vortrag_Boeckelmann_23022013_Osnabrueck_fuer_die_web.pdf)
 3 [Standards of heart rate variability](http://www.escardio.org/static_file/Escardio/Guidelines/Scientific-Statements/guidelines-Heart-Rate-Variability-FT-1996.pdf)
 4 [paper](http://marcusvollmer.github.io/HRV/files/paper.pdf)
+5 [website](http://www.hrv24.de/HRV-Lexikon.htm)
